@@ -1,0 +1,26 @@
+version: "3"
+services:
+  pageone:
+    build: ./PageOne
+    container_name: pageone_container
+    ports:
+      - "3001:80"
+    networks:
+      - networkHtml
+  pagetwo:
+    build: ./PageTwo
+    container_name: pagetwo_container
+    ports:
+      - "3002:80"
+    networks:
+      - networkHtml
+  pagethree:
+    build: ./PageThree
+    container_name: pagethree_container
+    ports:
+      - "3003:80"
+    networks:
+      - networkHtml
+
+networks:
+  networkHtml:
